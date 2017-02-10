@@ -1,6 +1,6 @@
 # hep-tools
 
-hep-tools is a set of scripts to do analyses at computing facilities for KCMS members (or whoever).
+hep-tools is a set of scripts to do analyses, mainly at KCMS computing facilities.
 
 Main tools:
 * create-batch - Submit cmsRun jobs. Supports job splitting and submitting at lxplus(lsb), KISTI T3(condor), KNU T2/T3(pbs)
