@@ -48,6 +48,7 @@ create-batch --jobName MyAnalysis --fileList InputFiles.txt \
 
 ### MC generation, emptySource
 Create-batch allows MC generations, there's no input root files but should give random seeds by its job section number. 
+create-batch automatically detects MC generation jobs by looking at the `process.source` type and it switches to the MC generation mode if it is `EmptySource`. Then it does not ask file list and job splitting is done with `--nJobs` option.
 
 ```
 create-batch --jobName MyMCGeneration --cfg generator_cfg.py \
