@@ -7,7 +7,8 @@ create-batch is a script to submit jobs to the batch clusters available for the 
 Prepare your usual cfg file (e.g, `myAnalysis_cfg.py`) and a text file with list of root files (e.g, `InputFiles.txt`).
 
 ```
-create-batch --jobName MyAnalysis --fileList InputFiles.txt --cfg myAnalysis_cfg.py --maxFiles 10
+create-batch --jobName MyAnalysis --fileList InputFiles.txt \
+             --cfg myAnalysis_cfg.py --maxFiles 10
 ```
 
 Will create working directory `MyAnalysis`. Configuration files `job_000_cfg.py`, `job_001_cfg.py`, ... which contains everything in your configuration file.
@@ -15,6 +16,7 @@ Will create working directory `MyAnalysis`. Configuration files `job_000_cfg.py`
 ### Saving output files to storage elements
 ```
 rfmkdir /store/user/$USER/MyAnalysis
-create-batch --jobName MyAnalysis --fileList InputFiles.txt --cfg myAnalysis_cfg.py --maxFiles 10 \
+create-batch --jobName MyAnalysis --fileList InputFiles.txt \
+             --cfg myAnalysis_cfg.py --maxFiles 10 \
              --transferDest /store/user/$USER/MyAnalysis
 ```
