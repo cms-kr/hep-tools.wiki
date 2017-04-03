@@ -2,7 +2,8 @@
 
 create-batch is a script to submit jobs to the batch clusters available for the KCMS members - KISTI tier-3, CERN lxplus, KNU tier-2, etc. All of these farms are based on different batch system like condor, lsb or torque(PBS). Create-batch splits CMSSW batch jobs, create temporary workarea, prepare job configuration files and submit them to the batch system.
 
-## Working examples (user data analysis)
+## Working examples 
+### User data analysis
 Prepare your usual cfg file (e.g, `myAnalysis_cfg.py`) and a text file with list of root files (e.g, `InputFiles.txt`).
 
 ```
@@ -10,3 +11,9 @@ create-batch --jobName MyAnalysis --fileList InputFiles.txt --cfg myAnalysis_cfg
 ```
 
 Will create working directory `MyAnalysis`. Configuration files `job_000_cfg.py`, `job_001_cfg.py`, ... which contains everything in your configuration file.
+
+### Saving output files to storage elements
+```
+rfmkdir /store/user/$USER/MyAnalysis
+create-batch --jobName MyAnalysis --fileList InputFiles.txt --cfg myAnalysis_cfg.py --maxFiles 10 --transferDest /store/user/$USER/MyAnalysis
+```
