@@ -11,7 +11,7 @@ create-batch --jobName MyAnalysis --fileList InputFiles.txt \
              --cfg myAnalysis_cfg.py --maxFiles 10
 ```
 
-Will create working directory `MyAnalysis`. Configuration files `job_000_cfg.py`, `job_001_cfg.py`, ... which contains everything in your configuration file.
+Will create working directory `MyAnalysis` and job archive file (`job.tar.gz`), run scripts (`run_YOUR_JOB_NAME.sh`, `submit.jds` for condor system,...), etc will be located under this directory. Configuration files `job_000_cfg.py`, `job_001_cfg.py`, ... will be also available in the same directory, but they are only for debugging.
 
 ### Saving output files to storage elements
 ```
