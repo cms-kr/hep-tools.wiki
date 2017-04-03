@@ -15,5 +15,6 @@ Will create working directory `MyAnalysis`. Configuration files `job_000_cfg.py`
 ### Saving output files to storage elements
 ```
 rfmkdir /store/user/$USER/MyAnalysis
-create-batch --jobName MyAnalysis --fileList InputFiles.txt --cfg myAnalysis_cfg.py --maxFiles 10 --transferDest /store/user/$USER/MyAnalysis
+create-batch --jobName MyAnalysis --fileList InputFiles.txt --cfg myAnalysis_cfg.py --maxFiles 10 \
+             --transferDest /store/user/$USER/MyAnalysis
 ```
